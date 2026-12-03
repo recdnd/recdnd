@@ -4,6 +4,8 @@
 
 <img src="img/sus-home.png" width="240" alt="sus dungeons - sus near home">
 
+➯ [🎸](https://rec.ooo/band) -> https://rec.ooo/band music site: buy without an account, re-download by email (Stripe / R2 / Resend)
+
 ➯ [🎛️](https://kiln.ooo) -> https://kiln.ooo deterministic text clean-up tool (boundary tests welcome)
 
 ➯ [🪢](https://ruvia.dev) -> https://ruvia.dev open access knot-based Tree Diagram Maker (feedback welcome)
