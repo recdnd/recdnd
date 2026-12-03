@@ -4,7 +4,7 @@
 
 <img src="img/sus-home.png" width="240" alt="sus dungeons - sus near home">
 
-➯ [🎸](https://rec.ooo/band) -> https://rec.ooo/band music site: buy without an account, re-download by email (Stripe / R2 / Resend)
+➯ [🎸](https://rec.ooo/band) -> https://rec.ooo/band Avant-garde mathcore band Rec Dungeons
 
 ➯ [🎛️](https://kiln.ooo) -> https://kiln.ooo deterministic text clean-up tool (boundary tests welcome)
 
