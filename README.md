@@ -5,7 +5,9 @@
 <img src="img/sus-home.png" width="240" alt="sus dungeons - sus near home">
 
 ➯ [🎛️](https://kiln.ooo) -> https://kiln.ooo deterministic text clean-up tool (boundary tests welcome)
+
 ➯ [🪢](https://ruvia.dev) -> https://ruvia.dev open access knot-based Tree Diagram Maker (feedback welcome)
+
 ➯ [🎸](https://rec.ooo/band) -> https://rec.ooo/band Band Division ✑ Avant-garde mathcore creation
 
 ```diff
